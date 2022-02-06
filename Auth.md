@@ -5,6 +5,7 @@
 <br/>
 호출 시 해당 플랫폼의 로그인 사이트로 리다이렉트  
 정보 제공 동의가 완료되면 /api/auth/kakao/callback으로 리다이렉트된다.
+![kakao](./img/kakao.png)
 <br/>
 <br/>
 
