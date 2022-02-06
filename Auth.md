@@ -5,7 +5,11 @@
 <br/>
 호출 시 해당 플랫폼의 로그인 사이트로 리다이렉트  
 정보 제공 동의가 완료되면 /api/auth/kakao/callback으로 리다이렉트된다.
+
+<br/>
+
 ![kakao](./img/kakao.png)
+
 <br/>
 <br/>
 
@@ -67,14 +71,14 @@ Content-Type: application/json; charset=utf-8
 
 ---
 
-## _Token 만료_
+## _카카오 로그아웃_
 
 <br/>
 access token, refresh token을 모두 만료시킨다.<br/>
 더 이상 대상 사용자의 정보로 카카오 API를 호출할 수 없도록 한다.<br/>
 호출 성공시 아래와 같은 로그아웃 창이 뜬다.
 
-[img]
+![kakaologout](./img/kakao_logout.png)
 <br/>
 <br/>
 
@@ -104,6 +108,8 @@ Host: kauth.kakao.com
 <br/>
 호출 시 해당 플랫폼의 로그인 사이트로 리다이렉트<br/>
 정보 제공 동의가 완료되면 /api/auth/naver/callback으로 리다이렉트된다.<br/>
+
+![naver](./img/naver.png)
 <br/>
 
 ### Request
@@ -190,6 +196,8 @@ Content-Type: application/json; charset=utf-8
 <br/>
 호출 시 해당 플랫폼의 로그인 사이트로 리다이렉트<br/>
 완료되면 /api/auth/google/callback으로 리다이렉트된다.<br/>
+
+![google](./img/google.png)
 <br/>
 
 ### Request
