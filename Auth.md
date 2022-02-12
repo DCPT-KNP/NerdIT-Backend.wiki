@@ -71,7 +71,7 @@ Content-Type: application/json; charset=utf-8
 
 ---
 
-## _카카오 로그아웃_
+## ~~_카카오 로그아웃_~~
 
 <br/>
 access token, refresh token을 모두 만료시킨다.<br/>
@@ -177,7 +177,7 @@ Content-Type: application/json; charset=utf-8
 
 ---
 
-## _네이버 로그아웃 (미완)_
+## ~~_네이버 로그아웃 (미완)_~~
 
 <br/>
 네이버 로그아웃에 대한 별도의 api가 없으며 사용자가 직접 네이버 서비스에서 로그아웃 하도록 처리해야함.<br/>
