@@ -1,9 +1,11 @@
 <details>
-    <h1>
+    <summary>
         <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Auth">Auth</a>
-    </h1>
+    </summary>
     <details>
-        <h2>Kakao</h2>
+        <summary>
+            Kakao
+        </summary>
         <ul>
             <li>
                 <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Auth#카카오-로그인">카카오 로그인</a>
