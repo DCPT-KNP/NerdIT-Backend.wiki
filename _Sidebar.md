@@ -48,6 +48,7 @@
         </ul>
     </details>
 </details>
+<hr>
 <details>
     <summary>
         <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Career-Model">Career Model</a>
@@ -63,6 +64,7 @@
         </ul>
     </details>
 </details>
+<hr>
 <details>
     <summary>
         <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/User">User</a>
