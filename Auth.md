@@ -49,7 +49,7 @@ Host: localhost:3000
 
 | name | type | description |
 |---|---|---|
-| accessToken | string | kakao에서 발급한 access token |
+| accessToken | string | 서버에서 발급한 access token |
 | nickname | string | 로그인한 사용자의 닉네임 |
 | email | string | 로그인한 사용자의 이메일 |
 
@@ -155,7 +155,7 @@ Host: localhost:3000
 
 | name | type | description |
 |---|---|---|
-| accessToken | string | naver에서 발급한 access token |
+| accessToken | string | 서버에서 발급한 access token |
 | id | string | 로그인한 사용자의 id |
 | email | string | 로그인한 사용자의 이메일 |
 
@@ -222,7 +222,8 @@ Host: accounts.google.com
 ## _구글 로그인 callback_
 
 <br/>
-refresh token이 없다.<br/>
+로그인이 성공했을때 나오는 redirect이다.<br/>
+로그인에 성공하면 httpOnly 쿠키에 refresh token을 담는다.<br/>
 <br/>
 
 ### Request
@@ -235,7 +236,7 @@ Host: localhost:3000
 
 | name | type | description |
 |---|---|---|
-| accessToken | string | google에서 발급한 access token |
+| accessToken | string | 서버에서 발급한 access token |
 | name | string | 로그인한 사용자의 이름 |
 | email | string | 로그인한 사용자의 이메일 |
 
