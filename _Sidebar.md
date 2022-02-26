@@ -48,7 +48,9 @@
         </ul>
     </details>
 </details>
+
 <hr>
+
 <details>
     <summary>
         <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Career-Model">Career Model</a>
@@ -61,14 +63,39 @@
             <li>
                 <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Career-Model#커리어-모델-생성">커리어 모델 생성</a>
             </li>
+            <li>
+                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Career-Model#커리어-모델-조회">커리어 모델 조회</a>
+            </li>
+        </ul>
+    </details>
+    <details>
+        <summary>
+            Skill List
+        </summary>
+        <ul>
+            <li>
+                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Career-Model#%EC%8A%A4%ED%82%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%8A%A4%ED%82%AC-%EC%84%A0%ED%83%9D-%ED%8E%98%EC%9D%B4%EC%A7%80%EC%97%90%EC%84%9C-%EC%82%AC%EC%9A%A9">스킬 데이터 (스킬 선택 페이지에서 사용)</a>
+            </li>
         </ul>
     </details>
 </details>
+
 <hr>
+
 <details>
     <summary>
         <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/User">User</a>
     </summary>
+    <details>
+        <summary>
+            User
+        </summary>
+        <ul>
+            <li>
+                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/User#%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4">유저 정보</a>
+            </li>
+        </ul>
+    </details>
     <details>
         <summary>
             Etc
