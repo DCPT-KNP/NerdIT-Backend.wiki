@@ -189,6 +189,7 @@ Content-Type: application/json; charset=utf-8
 ### Response
 
 ---
+
 # Google
 
 ## _구글 로그인_

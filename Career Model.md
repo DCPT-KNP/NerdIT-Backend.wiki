@@ -138,6 +138,8 @@ Content-Type: application/json; charset=utf-8
 
 ---
 
+# Skill List
+
 ## _스킬 데이터 (스킬 선택 페이지에서 사용)_
   
 <br/>
