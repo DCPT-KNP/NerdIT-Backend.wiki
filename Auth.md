@@ -16,7 +16,7 @@
 ### Request
 ```
 GET /api/auth/kakao
-Host: localhost:3000
+Host: http://13.209.35.135:3000
 ```
 
 ### Response
@@ -42,7 +42,7 @@ Host: kauth.kakao.com
 ### Request
 ```
 GET /api/auth/kakao/callback
-Host: localhost:3000
+Host: http://13.209.35.135:3000
 ```
 
 ### Response
@@ -85,7 +85,7 @@ access token, refresh token을 모두 만료시킨다.<br/>
 ### Request
 ```
 GET /api/auth/kakao/logout
-Host: localhost:3000
+Host: http://13.209.35.135:3000
 ```
 
 ### Response
@@ -115,7 +115,7 @@ Host: kauth.kakao.com
 ### Request
 ```
 GET /api/auth/naver
-Host: localhost:3000
+Host: http://13.209.35.135:3000
 ```
 
 ### Response
@@ -148,7 +148,7 @@ API 요청 실패시에는 에러 코드와 에러메시지가 전송된다.<br/
 ### Request
 ```
 GET /api/auth/naver/callback
-Host: localhost:3000
+Host: http://13.209.35.135:3000
 ```
 
 ### Response
@@ -204,7 +204,7 @@ Content-Type: application/json; charset=utf-8
 ### Request
 ```
 GET /api/auth/google
-Host: localhost:3000
+Host: http://13.209.35.135:3000
 ```
 
 ### Response
@@ -230,7 +230,7 @@ Host: accounts.google.com
 ### Request
 ```
 GET /api/auth/google/callback
-Host: localhost:3000
+Host: http://13.209.35.135:3000
 ```
 
 ### Response
