@@ -110,3 +110,37 @@
         </ul>
     </details>
 </details>
+
+<hr>
+
+<details>
+    <summary>
+        <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Skill-Card">Skill Card</a>
+    </summary>
+    <details>
+        <summary>
+            Skill Card
+        </summary>
+        <ul>
+            <li>
+                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Skill-Card#%EC%8A%A4%ED%82%AC-%EC%B9%B4%EB%93%9C-%EC%83%9D%EC%84%B1">스킬 카드 생성</a>
+            </li>
+            <li>
+                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Skill-Card#%EC%8A%A4%ED%82%AC-%EC%B9%B4%EB%93%9C-%EC%A1%B0%ED%9A%8C">스킬 카드 조회</a>
+            </li>
+            <li>
+                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Skill-Card#%EC%8A%A4%ED%82%AC-%EC%B9%B4%EB%93%9C-%EC%A7%84%ED%96%89-%EC%97%AC%EB%B6%80-%EC%88%98%EC%A0%95">스킬 카드 진행 여부 수정</a>
+            </li>
+        </ul>
+    </details>
+    <details>
+        <summary>
+            Mission (작성 미완)
+        </summary>
+        <ul>
+            <li>
+                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Skill-Card#%EB%AF%B8%EC%85%98-%EC%B6%94%EA%B0%80-%EC%9E%91%EC%84%B1-%EB%AF%B8%EC%99%84">미션 추가 (작성 미완)</a>
+            </li>
+        </ul>
+    </details>
+</details>
