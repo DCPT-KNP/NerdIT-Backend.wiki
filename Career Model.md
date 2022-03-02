@@ -10,7 +10,7 @@
 ### Request
 ```
 POST /api/career-model
-Host: http://13.209.35.135:3000
+Host: http://3.39.56.223:3000
 ```
 
 * Header
@@ -82,7 +82,7 @@ Content-Type: application/json; charset=utf-8
 ### Request
 ```
 GET /api/career-model
-Host: http://13.209.35.135:3000
+Host: http://3.39.56.223:3000
 ```
 
 * Header
@@ -154,7 +154,7 @@ Content-Type: application/json; charset=utf-8
 
 ```
 GET /api/career-model/skill
-Host: http://13.209.35.135:3000
+Host: http://3.39.56.223:3000
 ```
 
 ### Response

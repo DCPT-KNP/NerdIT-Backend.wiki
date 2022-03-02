@@ -10,7 +10,7 @@
 ### Request
 ```
 POST /api/skill-card
-Host: http://13.209.35.135:3000
+Host: http://3.39.56.223:3000
 ```
 
 * Header
@@ -81,7 +81,7 @@ Content-Type: application/json; charset=utf-8
 ### Request
 ```
 GET /api/skill-card
-Host: http://13.209.35.135:3000
+Host: http://3.39.56.223:3000
 ```
 
 * Header
@@ -160,7 +160,7 @@ Content-Type: application/json; charset=utf-8
 ### Request
 ```
 PATCH /api/skill-card
-Host: http://13.209.35.135:3000
+Host: http://3.39.56.223:3000
 ```
 
 * Header
@@ -248,7 +248,7 @@ Content-Type: application/json; charset=utf-8
 ### Request
 ```
 PATCH /api/skill-card
-Host: http://13.209.35.135:3000
+Host: http://3.39.56.223:3000
 ```
 
 * Header
