@@ -135,11 +135,20 @@
     </details>
     <details>
         <summary>
-            Mission (작성 미완)
+            Mission
         </summary>
         <ul>
             <li>
-                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Skill-Card#%EB%AF%B8%EC%85%98-%EC%B6%94%EA%B0%80-%EC%9E%91%EC%84%B1-%EB%AF%B8%EC%99%84">미션 추가 (작성 미완)</a>
+                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Skill-Card#%EB%AF%B8%EC%85%98-%EC%B6%94%EA%B0%80">미션 추가</a>
+            </li>
+            <li>
+                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Skill-Card#%EB%AF%B8%EC%85%98-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C">미션 리스트 조회</a>
+            </li>
+            <li>
+                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Skill-Card#%EB%AF%B8%EC%85%98-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95">미션 정보 수정</a>
+            </li>
+            <li>
+                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Skill-Card#%EB%AF%B8%EC%85%98-%EC%82%AD%EC%A0%9C">미션 삭제</a>
             </li>
         </ul>
     </details>
