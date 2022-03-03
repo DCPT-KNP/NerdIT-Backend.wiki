@@ -9,7 +9,7 @@
 
 ### Request
 ```
-POST /api/skill-card
+POST /skill-card
 Host: http://3.39.56.223:3000
 ```
 
@@ -80,7 +80,7 @@ Content-Type: application/json; charset=utf-8
 
 ### Request
 ```
-GET /api/skill-card
+GET /skill-card
 Host: http://3.39.56.223:3000
 ```
 
@@ -159,7 +159,7 @@ Content-Type: application/json; charset=utf-8
 
 ### Request
 ```
-PATCH /api/skill-card
+PATCH /skill-card
 Host: http://3.39.56.223:3000
 ```
 
@@ -247,7 +247,7 @@ Content-Type: application/json; charset=utf-8
 
 ### Request
 ```
-PATCH /api/skill-card
+PATCH /skill-card
 Host: http://3.39.56.223:3000
 ```
 

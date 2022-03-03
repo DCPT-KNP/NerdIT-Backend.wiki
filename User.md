@@ -9,7 +9,7 @@
 
 ### Request
 ```
-POST /api/user
+POST /user
 Host: http://3.39.56.223:3000
 ```
 
@@ -82,7 +82,7 @@ Content-Type: application/json; charset=utf-8
 
 ### Request
 ```
-POST /api/user/job-gorup
+POST /user/job-gorup
 Host: http://3.39.56.223:3000
 ```
 
@@ -159,7 +159,7 @@ Content-Type: application/json; charset=utf-8
 
 ### Request
 ```
-POST /api/user/career-year
+POST /user/career-year
 Host: http://3.39.56.223:3000
 ```
 

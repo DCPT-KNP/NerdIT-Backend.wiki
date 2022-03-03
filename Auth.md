@@ -4,7 +4,7 @@
 
 <br/>
 호출 시 해당 플랫폼의 로그인 사이트로 리다이렉트  
-정보 제공 동의가 완료되면 /api/auth/kakao/callback으로 리다이렉트된다.
+정보 제공 동의가 완료되면 /auth/kakao/callback으로 리다이렉트된다.
 
 <br/>
 
@@ -15,7 +15,7 @@
 
 ### Request
 ```
-GET /api/auth/kakao
+GET /auth/kakao
 Host: http://3.39.56.223:3000
 ```
 
@@ -35,13 +35,13 @@ Host: kauth.kakao.com
 ## _카카오 로그인 callback_
 
 <br/>
-/api/auth/kakao에서 로그인과 정보 제공 동의 과정이 완료되면 리다이렉트되는 URI이다.<br/>
+/auth/kakao에서 로그인과 정보 제공 동의 과정이 완료되면 리다이렉트되는 URI이다.<br/>
 로그인에 성공하면 httpOnly 쿠키에 refresh token을 담는다.<br/>
 <br/>
 
 ### Request
 ```
-GET /api/auth/kakao/callback
+GET /auth/kakao/callback
 Host: http://3.39.56.223:3000
 ```
 
@@ -84,7 +84,7 @@ access token, refresh token을 모두 만료시킨다.<br/>
 
 ### Request
 ```
-GET /api/auth/kakao/logout
+GET /auth/kakao/logout
 Host: http://3.39.56.223:3000
 ```
 
@@ -107,14 +107,14 @@ Host: kauth.kakao.com
 
 <br/>
 호출 시 해당 플랫폼의 로그인 사이트로 리다이렉트<br/>
-정보 제공 동의가 완료되면 /api/auth/naver/callback으로 리다이렉트된다.<br/>
+정보 제공 동의가 완료되면 /auth/naver/callback으로 리다이렉트된다.<br/>
 
 ![naver](./img/naver.png)
 <br/>
 
 ### Request
 ```
-GET /api/auth/naver
+GET /auth/naver
 Host: http://3.39.56.223:3000
 ```
 
@@ -134,20 +134,20 @@ Host: nid.naver.com
 ## _네이버 로그인 callback_
 
 <br/>
-/api/auth/naver에서 로그인과 정보 제공 동의 과정이 완료되면 리다이렉트되는 URI이다.<br/>
+/auth/naver에서 로그인과 정보 제공 동의 과정이 완료되면 리다이렉트되는 URI이다.<br/>
 로그인에 성공하면 httpOnly 쿠키에 refresh token을 담는다.<br/>
 API 요청 실패시에는 에러 코드와 에러메시지가 전송된다.<br/><br/>
 
 성공<br/>
-/api/auth/naver/callback?code={code값}&state={state값}<br/><br/>
+/auth/naver/callback?code={code값}&state={state값}<br/><br/>
 
 실패<br/>
-/api/auth/naver/callback?state={state값}&error={에러코드값}&error_description={에러메시지}<br/>
+/auth/naver/callback?state={state값}&error={에러코드값}&error_description={에러메시지}<br/>
 <br/>
 
 ### Request
 ```
-GET /api/auth/naver/callback
+GET /auth/naver/callback
 Host: http://3.39.56.223:3000
 ```
 
@@ -196,14 +196,14 @@ Content-Type: application/json; charset=utf-8
 
 <br/>
 호출 시 해당 플랫폼의 로그인 사이트로 리다이렉트<br/>
-완료되면 /api/auth/google/callback으로 리다이렉트된다.<br/>
+완료되면 /auth/google/callback으로 리다이렉트된다.<br/>
 
 ![google](./img/google.png)
 <br/>
 
 ### Request
 ```
-GET /api/auth/google
+GET /auth/google
 Host: http://3.39.56.223:3000
 ```
 
@@ -229,7 +229,7 @@ Host: accounts.google.com
 
 ### Request
 ```
-GET /api/auth/google/callback
+GET /auth/google/callback
 Host: http://3.39.56.223:3000
 ```
 

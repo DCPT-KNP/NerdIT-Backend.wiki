@@ -9,7 +9,7 @@
 
 ### Request
 ```
-POST /api/career-model
+POST /career-model
 Host: http://3.39.56.223:3000
 ```
 
@@ -81,7 +81,7 @@ Content-Type: application/json; charset=utf-8
 
 ### Request
 ```
-GET /api/career-model
+GET /career-model
 Host: http://3.39.56.223:3000
 ```
 
@@ -153,7 +153,7 @@ Content-Type: application/json; charset=utf-8
 ### Request
 
 ```
-GET /api/career-model/skill
+GET /career-model/skill
 Host: http://3.39.56.223:3000
 ```
 
