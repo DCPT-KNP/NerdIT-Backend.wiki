@@ -11,6 +11,8 @@
 
 ### Request
 
+* Query
+
 | name | type | description | null |
 |---|---|---|---|
 | code | string | 카카오에서 발급한 인가코드 | X |
@@ -53,6 +55,8 @@ Content-Type: application/json; charset=utf-8
 <br/>
 
 ### Request
+
+* Query
 
 | name | type | description | null |
 |---|---|---|---|
