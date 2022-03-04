@@ -10,12 +10,6 @@
             <li>
                 <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Auth#카카오-로그인">카카오 로그인</a>
             </li>
-            <li>
-                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Auth#카카오-로그인-callback">카카오 로그인 callback</a>
-            </li>
-            <li>
-                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Auth#카카오-로그이웃-사용-중지">카카오 로그아웃 (사용 중지)</a>
-            </li>
         </ul>
     </details>
     <details>
@@ -25,12 +19,6 @@
         <ul>
             <li>
                 <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Auth#네이버-로그인">네이버 로그인</a>
-            </li>
-            <li>
-                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Auth#네이버-로그인-callback">네이버 로그인 callback</a>
-            </li>
-            <li>
-                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Auth#네이버-로그아웃-미완-사용-중지">네이버 로그아웃 (미완) (사용 중지)</a>
             </li>
         </ul>
     </details>
