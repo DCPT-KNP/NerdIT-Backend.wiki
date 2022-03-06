@@ -138,6 +138,86 @@ Content-Type: application/json; charset=utf-8
 
 ---
 
+## _로드맵 제목 수정_
+
+<br/>
+로드맵 제목을 수정한다.<br/>
+요청시 헤더에 access token을 넣어 요청한다.<br/>
+<br/>
+
+### Request
+```
+PATCH /career-model
+Host: http://3.39.56.223:3000
+```
+
+* Header
+
+| name | type | description | null |
+| --- | --- | --- | --- |
+| Authorization | string | access token을 담아서 요청 | X |
+
+```
+Authorization: Bearer {ACCESS_TOKEN}
+```
+
+* Body
+
+| name | type | description | null |
+| --- | --- | --- | --- |
+| id | integer | 수정할 로드맵의 고유 인덱스 번호 | X |
+| title | string | 수정할 로드맵의 제목 | X |
+
+```
+{
+    "id": 3,
+    "title": "수정된 제목"
+}
+```
+
+### Response
+
+* 모델 조회 성공
+
+| name | type | description |
+|---|---|---|
+| email | string | 사용자 이메일 |
+| nickname | string | 사용자 닉네임 |
+| id | integer | 사용자 인덱스 번호 |
+| careerModel | object | 커리어 모델 (primary, secondary) |
+| otherCategories | object[] | 기타 역량 |
+
+```
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+
+{
+    "success": true,
+    "message": "커리어 모델 조회 성공",
+    "response": {
+        "email": ,
+        "nickname": ,
+        "id": ,
+        "careerModel": {
+            "type": 커리어 모델 타입,
+            "title": 로드맵 제목,
+            "primaryTag": primary 역량,
+            "secondaryTag": secondary 역량 (없으면 null),
+            "id": 커리어 모델 인덱스 번호
+        },
+        "otherCategories": [
+            {
+                "tag": 기타 역량,
+                "id": 기타 역량 인덱스 번호
+            },
+            ...
+        ]
+    }
+}
+```
+
+---
+
 # Skill List
 
 ## _스킬 데이터 (스킬 선택 페이지에서 사용)_

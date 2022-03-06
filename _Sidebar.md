@@ -2,6 +2,9 @@
     <summary>
         <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Auth">Auth</a>
     </summary>
+    <li>
+        <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Auth#공통">공통</a>
+    </li>
     <details>
         <summary>
             Kakao
@@ -53,6 +56,9 @@
             </li>
             <li>
                 <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Career-Model#커리어-모델-조회">커리어 모델 조회</a>
+            </li>
+            <li>
+                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/Career-Model#로드맵-제목-수정">로드맵 제목 수정</a>
             </li>
         </ul>
     </details>

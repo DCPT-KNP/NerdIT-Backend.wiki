@@ -31,6 +31,7 @@ Authorization: Bearer {ACCESS_TOKEN}
 | --- | --- | --- |
 | email | string | 사용자 이메일 |
 | nickname | string | 사용자 닉네임 |
+| careerYear | string | 사용자 연차 |
 | id | integer | 사용자 인덱스 번호 |
 | jobGroups | object[] | 사용자 직군 리스트 |
 
@@ -43,7 +44,8 @@ Content-Type: application/json; charset=utf-8
     "message": "유저와 직군 정보 조회 성공",
     "response": {
         "email": ,
-        "nickname": 
+        "nickname": ,
+        "careerYear": ,
         "id": ,
         "jobGroups": [
             {
