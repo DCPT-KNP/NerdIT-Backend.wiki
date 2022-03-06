@@ -177,15 +177,15 @@ Authorization: Bearer {ACCESS_TOKEN}
 
 ### Response
 
-* 모델 조회 성공
+* 로드맵 제목 수정 성공
 
 | name | type | description |
 |---|---|---|
-| email | string | 사용자 이메일 |
-| nickname | string | 사용자 닉네임 |
-| id | integer | 사용자 인덱스 번호 |
-| careerModel | object | 커리어 모델 (primary, secondary) |
-| otherCategories | object[] | 기타 역량 |
+| type | string | 모델 타입 |
+| title | string | 수정된 모델 제목 |
+| primaryTag | string | 모델 primary 역량 |
+| secondaryTag | string | 모델 secondary 역량 |
+| id | integer | 수정된 모델 고유 인덱스 번호 |
 
 ```
 HTTP/1.1 200 OK
@@ -193,25 +193,13 @@ Content-Type: application/json; charset=utf-8
 
 {
     "success": true,
-    "message": "커리어 모델 조회 성공",
+    "message": "로드맵 제목 수정 성공",
     "response": {
-        "email": ,
-        "nickname": ,
-        "id": ,
-        "careerModel": {
-            "type": 커리어 모델 타입,
-            "title": 로드맵 제목,
-            "primaryTag": primary 역량,
-            "secondaryTag": secondary 역량 (없으면 null),
-            "id": 커리어 모델 인덱스 번호
-        },
-        "otherCategories": [
-            {
-                "tag": 기타 역량,
-                "id": 기타 역량 인덱스 번호
-            },
-            ...
-        ]
+        "type": "PI",
+        "title": "수정된 제목",
+        "primaryTag": "BXD",
+        "secondaryTag": "UXD",
+        "id": "3"
     }
 }
 ```
