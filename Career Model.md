@@ -195,11 +195,11 @@ Content-Type: application/json; charset=utf-8
     "success": true,
     "message": "로드맵 제목 수정 성공",
     "response": {
-        "type": "PI",
-        "title": "수정된 제목",
-        "primaryTag": "BXD",
-        "secondaryTag": "UXD",
-        "id": "3"
+        "type": ,
+        "title": ,
+        "primaryTag": ,
+        "secondaryTag": ,
+        "id": 
     }
 }
 ```
