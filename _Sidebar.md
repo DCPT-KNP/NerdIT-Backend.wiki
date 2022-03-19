@@ -99,7 +99,13 @@
                 <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/User#직군-등록">직군 등록</a>
             </li>
             <li>
+                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/User#직군-수정">직군 수정</a>
+            </li>
+            <li>
                 <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/User#연차-등록">연차 등록</a>
+            </li>
+            <li>
+                <a href="https://github.com/DCPT-KNP/NerdIT-Backend/wiki/User#연차-수정">연차 수정</a>
             </li>
         </ul>
     </details>
