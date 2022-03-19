@@ -30,7 +30,7 @@ Authorization: Bearer {ACCESS_TOKEN}
 | type | string | shape model 선택<br/>I, T, PI | X |
 | primaryTag | string | primary 역량 선택<br/>UXD, UXR, UXW, UID, IXD, BXD, GRD | X |
 | secondaryTag | string | secondary 역량 선택 (PI 모델 선택시에만) | O |
-| otherTag | string[] | 기타 역량 선택 (T, PI 모델 선택시) (1~3개) | O |
+| otherTag | string[] | 기타 역량 선택 (T, PI 모델 선택시) (1개 이상) | O |
 
 ```
 {
